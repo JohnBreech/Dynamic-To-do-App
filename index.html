@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="src/style.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Advanced To-Do List App</title>
+</head>
+<body class="bg-gray-200 flex justify-center items-center h-screen">
+  <div class="w-120 min-h-100 h-auto bg-gray-100 rounded-2xl drop-shadow-lg flex flex-col"> 
+    <div class="header bg-purple-700 w-full h-auto rounded-t-2xl p-5">
+      <h1 class="text-gray-100 font-semibold text-2xl"><i class="bi bi-check-circle-fill text-md"></i> My Tasks</h1>
+      <h1 id="date" class="text-gray-100 text-md">Sunday, March 29</h1>
+    </div>
+
+    <div class="bg-gray-100 w-full h-auto border-b-2 border-gray-400 flex justify-center align-middle gap-5 p-5">
+      <input id="inputTask" type="text" placeholder="What do you need to do?" class="w-2/3 bg-gray-50 rounded-md pl-2">
+      <i id="addTask" class="bi bi-plus-square-fill text-purple-700 text-3xl hover:text-purple-800 active:text-purple-900"></i>
+    </div>
+
+    <div class="select w-full h-auto border-b-2 border-gray-400 flex gap-5 pt-2 pb-2 pl-5">
+      <h1 class="select" id="all">All</h1>
+      <h1 class="select" id="active">Active</h1>
+      <h1 class="select" id="completed">Completed</h1>
+    </div>
+
+    <div id="tasks" class="w-full h-auto">
+    </div>
+
+    <div class="bg-gray-100 mt-auto rounded-b-2xl pl-5 pr-5 pb-2 flex justify-between">
+      <h5 id="itemsLeft" class="select"></h5>
+      <h5 id="clear" class="select">Clear Completed</h5>
+    </div>
+  </div>
+
+  <script src="src/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+@import "bootstrap-icons/font/bootstrap-icons";
+@import "tailwindcss";
+
+.select {
+    @apply hover:cursor-pointer text-gray-700
+}
